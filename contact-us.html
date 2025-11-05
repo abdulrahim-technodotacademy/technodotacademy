@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Tomorrow Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; }
+        header { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: #0c4a6e; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { text-decoration: none; color: #333; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: #1e9db3; }
+        .breadcrumb { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; display: flex; gap: 0.5rem; color: #666; font-size: 0.9rem; }
+        .breadcrumb a { color: #1e9db3; text-decoration: none; }
+        .hero { background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%); color: white; padding: 4rem 2rem; text-align: center; }
+        .hero h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; }
+        .content { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .contact-form { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .contact-form h2 { color: #0c4a6e; margin-bottom: 1.5rem; }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; color: #0c4a6e; font-weight: 500; }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 1rem; }
+        .form-group textarea { min-height: 120px; resize: vertical; }
+        .submit-btn { background: #1e9db3; color: white; padding: 1rem 2rem; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; width: 100%; }
+        .submit-btn:hover { background: #0891b2; }
+        .contact-info { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .contact-info h2 { color: #0c4a6e; margin-bottom: 1.5rem; }
+        .info-item { margin-bottom: 2rem; }
+        .info-item .icon { font-size: 2rem; margin-bottom: 0.5rem; }
+        .info-item h3 { color: #0c4a6e; margin-bottom: 0.5rem; }
+        .info-item p { color: #666; }
+        .info-item a { color: #1e9db3; text-decoration: none; }
+        .info-item a:hover { text-decoration: underline; }
+        .offices-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .office-card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .office-card .icon { font-size: 2rem; margin-bottom: 1rem; }
+        .office-card h3 { color: #0c4a6e; margin-bottom: 0.5rem; }
+        .office-card p { color: #666; font-size: 0.95rem; }
+        .social-links { display: flex; gap: 1rem; margin-top: 1rem; }
+        .social-links a { display: inline-block; width: 40px; height: 40px; background: #f0f9ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 1.2rem; }
+        .social-links a:hover { background: #1e9db3; color: white; }
+        footer { background: #0c4a6e; color: white; padding: 2rem; text-align: center; }
+        @media (max-width: 768px) { .nav-links { display: none; } .contact-container { grid-template-columns: 1fr; } .offices-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-top">
+                    <div class="logo">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/cd3e70466238584d229e88d14a5186b1" alt="Technodot Academy Logo" style="height: 45px;">
+                    </div>
+                    <div class="header-right">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search courses, programs, or topics...">
+                            <button type="submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.35-4.35"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <a href="#signup" class="btn-signup">Sign Up</a>
+                    </div>
+                </div>
+                <div class="header-bottom">
+                    <nav>
+                        <ul>
+                            <li><a href="#topics">Topics</a></li>
+                            <li><a href="vendors.html">Vendors</a></li>
+                            <li><a href="universities.html">Universities</a></li>
+                            <li><a href="earn-learn.html">Earn & Learn</a></li>
+                            <li><a href="rnd.html">R&D&I</a></li>
+                            <li><a href="business.html">Business</a></li>
+                            <li><a href="about.html">About</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <a href="about.html">About</a> / <span>Contact Us</span>
+    </div>
+
+    <section class="hero">
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you. Reach out for inquiries, support, or partnerships</p>
+    </section>
+
+    <div class="content">
+        <div class="contact-container">
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="course-inquiry">Course Inquiry</option>
+                            <option value="admission">Admission Support</option>
+                            <option value="corporate">Corporate Training</option>
+                            <option value="partnership">Partnership Opportunity</option>
+                            <option value="support">Technical Support</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                
+                <div class="info-item">
+                    <div class="icon">📞</div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+918012345678">+91-80-1234-5678</a></p>
+                    <p><a href="tel:+918087654321">+91-80-8765-4321</a></p>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>General: <a href="mailto:info@tomorrowacademy.com">info@tomorrowacademy.com</a></p>
+                    <p>Admissions: <a href="mailto:admissions@tomorrowacademy.com">admissions@tomorrowacademy.com</a></p>
+                    <p>Corporate: <a href="mailto:corporate@tomorrowacademy.com">corporate@tomorrowacademy.com</a></p>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">🕐</div>
+                    <h3>Business Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 7:00 PM IST</p>
+                    <p>Saturday: 10:00 AM - 5:00 PM IST</p>
+                    <p>Sunday: Closed</p>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">🌐</div>
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn">💼</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="Facebook">📘</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="YouTube">📺</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="offices-grid">
+            <div class="office-card">
+                <div class="icon">🏢</div>
+                <h3>Headquarters - Bangalore</h3>
+                <p>123 Tech Park, Electronic City</p>
+                <p>Bangalore, Karnataka 560100</p>
+                <p>India</p>
+            </div>
+
+            <div class="office-card">
+                <div class="icon">🏢</div>
+                <h3>Hyderabad Office</h3>
+                <p>456 Hi-Tech City Road</p>
+                <p>Hyderabad, Telangana 500081</p>
+                <p>India</p>
+            </div>
+
+            <div class="office-card">
+                <div class="icon">🏢</div>
+                <h3>Mumbai Office</h3>
+                <p>789 Business District</p>
+                <p>Mumbai, Maharashtra 400001</p>
+                <p>India</p>
+            </div>
+
+            <div class="office-card">
+                <div class="icon">🏢</div>
+                <h3>Dubai Office</h3>
+                <p>Dubai Silicon Oasis</p>
+                <p>Dubai, UAE</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Tomorrow Academy. All rights reserved.</p>
+    </footer>
+</body>
+</html>

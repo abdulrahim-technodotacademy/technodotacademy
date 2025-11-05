@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placements - Tomorrow Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; }
+        header { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: #0c4a6e; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { text-decoration: none; color: #333; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: #1e9db3; }
+        .breadcrumb { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; display: flex; gap: 0.5rem; color: #666; font-size: 0.9rem; }
+        .breadcrumb a { color: #1e9db3; text-decoration: none; }
+        .hero { background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%); color: white; padding: 4rem 2rem; text-align: center; }
+        .hero h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; }
+        .content { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .section { margin-bottom: 4rem; }
+        .section h2 { font-size: 2rem; color: #0c4a6e; margin-bottom: 1.5rem; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0; }
+        .stat-card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); text-align: center; }
+        .stat-card .icon { font-size: 3rem; margin-bottom: 1rem; }
+        .stat-card .number { font-size: 2.5rem; font-weight: 700; color: #1e9db3; margin-bottom: 0.5rem; }
+        .stat-card .label { color: #666; }
+        .success-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; }
+        .success-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .success-photo { height: 250px; background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%); display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+        .success-content { padding: 2rem; }
+        .success-content h3 { color: #0c4a6e; margin-bottom: 0.5rem; }
+        .success-content .company { color: #1e9db3; font-weight: 600; margin-bottom: 1rem; }
+        .success-content .package { background: #f0f9ff; color: #0891b2; padding: 0.5rem 1rem; border-radius: 20px; display: inline-block; font-weight: 600; margin-bottom: 1rem; }
+        .companies-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .company-logo { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); text-align: center; font-size: 1.5rem; font-weight: 700; color: #0c4a6e; }
+        footer { background: #0c4a6e; color: white; padding: 2rem; text-align: center; }
+        @media (max-width: 768px) { .nav-links { display: none; } .success-grid, .companies-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-top">
+                    <div class="logo">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/cd3e70466238584d229e88d14a5186b1" alt="Technodot Academy Logo" style="height: 45px;">
+                    </div>
+                    <div class="header-right">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search courses, programs, or topics...">
+                            <button type="submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.35-4.35"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <a href="#signup" class="btn-signup">Sign Up</a>
+                    </div>
+                </div>
+                <div class="header-bottom">
+                    <nav>
+                        <ul>
+                            <li><a href="#topics">Topics</a></li>
+                            <li><a href="vendors.html">Vendors</a></li>
+                            <li><a href="universities.html">Universities</a></li>
+                            <li><a href="earn-learn.html">Earn & Learn</a></li>
+                            <li><a href="rnd.html">R&D&I</a></li>
+                            <li><a href="business.html">Business</a></li>
+                            <li><a href="about.html">About</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / <a href="about.html">About</a> / <span>Placements</span>
+    </div>
+
+    <section class="hero">
+        <h1>Student Placements & Success Stories</h1>
+        <p>Our students are thriving in top companies worldwide</p>
+    </section>
+
+    <div class="content">
+        <section class="section">
+            <h2>Placement Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="icon">🎯</div>
+                    <div class="number">85%</div>
+                    <div class="label">Placement Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">💰</div>
+                    <div class="number">₹6.5L</div>
+                    <div class="label">Average Package</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">🏆</div>
+                    <div class="number">₹18L</div>
+                    <div class="label">Highest Package</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">🤝</div>
+                    <div class="number">500+</div>
+                    <div class="label">Hiring Partners</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Success Stories</h2>
+            <div class="success-grid">
+                <div class="success-card">
+                    <div class="success-photo">👨‍💼</div>
+                    <div class="success-content">
+                        <h3>Rahul Verma</h3>
+                        <div class="company">Software Engineer at Google</div>
+                        <div class="package">₹18 LPA</div>
+                        <p>"Tomorrow Academy's Full Stack program was a game-changer. The hands-on projects and placement support helped me land my dream job at Google!"</p>
+                    </div>
+                </div>
+
+                <div class="success-card">
+                    <div class="success-photo">👩‍💼</div>
+                    <div class="success-content">
+                        <h3>Priya Sharma</h3>
+                        <div class="company">Data Analyst at Amazon</div>
+                        <div class="package">₹12 LPA</div>
+                        <p>"The Data Analytics program gave me practical skills and confidence. Within 2 months of completion, I got placed at Amazon. Forever grateful!"</p>
+                    </div>
+                </div>
+
+                <div class="success-card">
+                    <div class="success-photo">👨‍💼</div>
+                    <div class="success-content">
+                        <h3>Amit Patel</h3>
+                        <div class="company">Cloud Engineer at Microsoft</div>
+                        <div class="package">₹15 LPA</div>
+                        <p>"The AWS certification training was comprehensive. The instructors were industry experts who prepared me well for both certification and job interviews."</p>
+                    </div>
+                </div>
+
+                <div class="success-card">
+                    <div class="success-photo">👩‍💼</div>
+                    <div class="success-content">
+                        <h3>Sneha Reddy</h3>
+                        <div class="company">Digital Marketing Manager at Flipkart</div>
+                        <div class="package">₹10 LPA</div>
+                        <p>"From a fresher to Digital Marketing Manager in 2 years! The practical approach and industry connections made all the difference."</p>
+                    </div>
+                </div>
+
+                <div class="success-card">
+                    <div class="success-photo">👨‍💼</div>
+                    <div class="success-content">
+                        <h3>Karthik Krishnan</h3>
+                        <div class="company">Product Manager at PayTM</div>
+                        <div class="package">₹14 LPA</div>
+                        <p>"The MBA program combined with practical training gave me the perfect blend of theory and practice needed for product management."</p>
+                    </div>
+                </div>
+
+                <div class="success-card">
+                    <div class="success-photo">👩‍💼</div>
+                    <div class="success-content">
+                        <h3>Ananya Singh</h3>
+                        <div class="company">UX Designer at Swiggy</div>
+                        <div class="package">₹9 LPA</div>
+                        <p>"The UI/UX course portfolio projects were so impressive that I got interview calls from 5+ companies. Currently loving my role at Swiggy!"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Our Hiring Partners</h2>
+            <p>We've partnered with 500+ companies across industries to provide placement opportunities to our students.</p>
+            <div class="companies-grid">
+                <div class="company-logo">Google</div>
+                <div class="company-logo">Microsoft</div>
+                <div class="company-logo">Amazon</div>
+                <div class="company-logo">Flipkart</div>
+                <div class="company-logo">Accenture</div>
+                <div class="company-logo">TCS</div>
+                <div class="company-logo">Infosys</div>
+                <div class="company-logo">Wipro</div>
+                <div class="company-logo">Cognizant</div>
+                <div class="company-logo">IBM</div>
+                <div class="company-logo">PayTM</div>
+                <div class="company-logo">Swiggy</div>
+                <div class="company-logo">Zomato</div>
+                <div class="company-logo">Ola</div>
+                <div class="company-logo">PhonePe</div>
+                <div class="company-logo">Freshworks</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Placement Support</h2>
+            <p>We provide comprehensive placement support including:</p>
+            <ul style="list-style: none; padding: 0;">
+                <li style="padding: 0.5rem 0 0.5rem 2rem; position: relative;">
+                    <span style="position: absolute; left: 0; color: #1e9db3; font-weight: bold;">✓</span>
+                    Resume building and optimization
+                </li>
+                <li style="padding: 0.5rem 0 0.5rem 2rem; position: relative;">
+                    <span style="position: absolute; left: 0; color: #1e9db3; font-weight: bold;">✓</span>
+                    Mock interviews and feedback
+                </li>
+                <li style="padding: 0.5rem 0 0.5rem 2rem; position: relative;">
+                    <span style="position: absolute; left: 0; color: #1e9db3; font-weight: bold;">✓</span>
+                    LinkedIn profile optimization
+                </li>
+                <li style="padding: 0.5rem 0 0.5rem 2rem; position: relative;">
+                    <span style="position: absolute; left: 0; color: #1e9db3; font-weight: bold;">✓</span>
+                    Job postings and referrals
+                </li>
+                <li style="padding: 0.5rem 0 0.5rem 2rem; position: relative;">
+                    <span style="position: absolute; left: 0; color: #1e9db3; font-weight: bold;">✓</span>
+                    Campus recruitment drives
+                </li>
+                <li style="padding: 0.5rem 0 0.5rem 2rem; position: relative;">
+                    <span style="position: absolute; left: 0; color: #1e9db3; font-weight: bold;">✓</span>
+                    Salary negotiation guidance
+                </li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Tomorrow Academy. All rights reserved.</p>
+    </footer>
+</body>
+</html>
